@@ -4,7 +4,7 @@ Unity C# prototypes and hardened gameplay scripts for Game Developer internship 
 
 ## Demo & Builds
 - Gameplay Video (2D & 3D): `[ลิงก์ YouTube 2D GAME : https://youtu.be/rP4eBgTPL-I, ลิงก์ YouTube 3D GAME : https://youtu.be/8ktpaos-pbY]`
-- Windows Build (.exe / .zip): `[ลิงก์ itch.io 2D GAME: https://yuttapoom.itch.io/splitblade]`, `[ไฟล์ .zip 2D GAME & 3D GAME / Google Drive]`
+- Windows Build (.exe / .zip): `[ลิงก์ itch.io 2D GAME: https://yuttapoom.itch.io/splitblade, ลิงก์ itch.io 3D GAME: https://yuttapoom.itch.io/cyberblade]`, `[ไฟล์ .zip 2D GAME & 3D GAME / Google Drive]`
 
 ## Highlights
 - **2D Action-Platformer**: Combat, multi-phase splitting Slime AI & Boss encounters, Drag-and-Drop + Stacking Inventory, NPC dialogue, Scene Flow, Win/Lose UI, and defensive programming audit (`null` checks, lifecycle guards, `OnDestroy` cleanup).
